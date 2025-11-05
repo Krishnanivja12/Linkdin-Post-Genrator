@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  linkedin_post_gen:
+    build: .
+    container_name: linkedin_post_gen
+    env_file: .env
+    volumes:
+      - .:/app
+    command: python main.py
